@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Makich — Luxury Cosmetics</title>
+        <style>
+            h1{
+            margin: 10px;
+            font-size: 100px;
+            color: #b0d1ea;
+            letter-spacing: 1px;  
+            text-align: center;
+            }
+            p{
+            margin: 10px;
+            text-align: center;
+                
+            }
+            nav{
+                text-align: center;
+                
+                
+            }
+            nav a{
+                margin: 15px;
+               
+            }
+         
+            
+        </style>
+    </head>
+    <body>
+        
+       <header>
+         <h1>Makich</h1>
+        <p>Luxury Cosmetics — Искусство совершенства</p>
+        </header>
+        
+        <nav> 
+            <a href="#">Главная</a>
+            <a href="#">О бренде</a>
+            <a href="#">Контакты</a>
+            <a href="#">Коллекции</a>
+        </nav>
+      
+      
+    </body>
+</html>
