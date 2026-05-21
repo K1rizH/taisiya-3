@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bloom Boutique</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    background:#cfc5de;
+    font-family:'Nunito', sans-serif;
+    color:#5b476b;
+}
+.wrapper{
+    max-width:1100px;
+    margin:40px auto;
+    background:#f8d6e3;
+    border-radius:35px;
+    overflow:hidden;
+    border:2px solid #8f78a8;
+}
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 40px;
+    background:#f4c8db;
+}
+.logo{
+    font-size:34px;
+    font-weight:700;
+    color:white;
+    letter-spacing:2px;
+}
+nav a{
+    margin:0 12px;
+    text-decoration:none;
+    color:#5b476b;
+    font-weight:700;
+    font-size:14px;
+}
+.hero{
+    display:grid;
+    align-items:center;
+    padding:60px 40px;
+    background:#f7bfd7;
+}
+.hero img{
+    width:100%;
+    border-radius:25px;
+}
+.hero-text h1{
+    font-size:55px;
+    color:white;
+    line-height:1.1;
+}
+.hero-text p{
+    margin-top:10px;
+    font-size:18px;
+}
+.btn{
+    margin-top:25px;
+    padding:12px 24px;
+    border:none;
+    border-radius:30px;
+    background:#8d6bb3;
+    color:white;
+    cursor:pointer;
+    font-weight:700;
+}
+.features{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+    padding:40px;
+    background:#d8c5ea;
+    text-align:center;
+}
+.feature{
+    background:#f8d6e3;
+    padding:20px;
+    border-radius:20px;
+}
+.feature h3{
+    margin-top:10px;
+}
+.catalog{
+    padding:50px 40px;
+    background:#fff;
+}
+.catalog h2{
+    text-align:center;
+    margin-bottom:30px;
+    font-size:40px;
+}
+.products{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+}
+.product{
+    background:#f8d6e3;
+    border-radius:25px;
+    padding:20px;
+    text-align:center;
+}
+.product img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:20px;
+}
+.price{
+    margin-top:10px;
+    font-size:22px;
+    font-weight:bold;
+}
+.sale{
+    background:#f7bfd7;
+    padding:60px 30px;
+    text-align:center;
+}
+
+.sale h2{
+    font-size:45px;
+    color:white;
+}
+.sale-box{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+.sale-card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+}
+.cart{
+    position:fixed;
+    right:15px;
+    bottom:15px;
+    width:250px;
+    background:white;
+    border-radius:25px;
+    padding:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+.cart h3{
+    margin-bottom:10px;
+}
+.cart ul{
+    margin-top:10px;
+    margin-bottom:10px;
+}
+.cart li{
+    margin-bottom:5px;
+}
+.order{
+    padding:50px 40px;
+    background:#f8d6e3;
+}
+.order h2{
+    text-align:center;
+    margin-bottom:20px;
+}
+.form{
+    max-width:500px;
+    margin:auto;
+}
+input{
+    width:100%;
+    padding:14px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:15px;
+}
+footer{
+    text-align:center;
+    padding:30px;
+    background:#d6b8ea;
+    color:white;
+}
+@media(max-width:900px){
+
+.hero{
+    grid-template-columns:1fr;
+    text-align:center;
+}
+.features{
+    grid-template-columns:1fr 1fr;
+}
+.products{
+    grid-template-columns:1fr;
+}
+.sale-box{
+    grid-template-columns:1fr;
+}
+header{
+    flex-direction:column;
+    gap:15px;
+}
+.cart{
+    width:90%;
+    left:5%;
+    right:5%;
+}
+}
+</style>
+
+</head>
+<body>
+ <div class="wrapper">
+<header>
+<div class="logo">Flo</div>
+<nav>
+    <a href="#">Главная</a>
+    <a href="#">Каталог</a>
+    <a href="#">Акции</a>
+    <a href="#">Контакты</a>
+</nav>
+</header>
+
+<section class="hero">  
+<div class="hero-text">
+    <h1>Нежные букеты для особых моментов</h1>
+<p>
+Свежие цветы, доставка по всему городу в день заказа.
+</p>
+<button class="btn">Смотреть каталог</button>
+</div>
+<img src="https://shedevrum.ai/text-to-image/">
+</section>
+
+<section class="features">
+
+<div class="feature">
+<h3>Свежие цветы</h3>
+<p>Ежедневные поставки</p>
+</div>
+
+<div class="feature">
+<h3>Доставка</h3>
+<p>Быстро и удобно</p>
+</div>
+
+<div class="feature">
+<h3>Авторские букеты</h3>
+<p>Уникальный дизайн</p>
+</div>
+
+<div class="feature">
+<h3>Подарочная упаковка</h3>
+<p>Бесплатно</p>
+</div>
+</section>
+     
+<section class="catalog">
+<h2>Каталог букетов</h2>
+
+<div class="products">
+
+<div class="product">
+<img src="https://main-cdn.sbermegamarket.ru/big1/hlr-system/-11/634/373/351/301/21/100064421012b0.jpg">
+<p class="price">15000₽</p>
+<button class="btn" onclick="addToCart('Розовый букет',1500)">В корзину</button>
+</div>
+
+<div class="product">
+<img src="https://main-cdn.sbermegamarket.ru/big1/hlr-system/133/165/191/925/192/5/100064400437b0.jpg">
+<h3>Пионы</h3>
+<p class="price">12000₽</p>
+<button class="btn" onclick="addToCart('Тюльпаны',1200)">В корзину</button>
+</div>
+
+<div class="product">
+<img src="https://main-cdn.sbermegamarket.ru/big1/hlr-system/198/430/897/251/410/25/100068315961b0.jpg">
+<h3>Альстромерия</h3>
+<p class="price">18000₽</p>
+<button class="btn" onclick="addToCart('Лилии Premium',1800)">В корзину</button>
+</div>
+</div>
+</section>
+
+<section class="sale">
+<h2> Акции</h2>
+<div class="sale-box">
+<div class="sale-card">
+<h3>Скидка 20%</h3>
+<p>На все розы до воскресенья</p>
+</div>
+
+<div class="sale-card">
+<h3>2+1</h3>
+<p>Третий букет бесплатно</p>
+</div>
+
+<div class="sale-card">
+<h3>Бесплатная доставка</h3>
+<p>При заказе от 12000₽</p>
+</div>
+</div>
+</section>
+
+<section class="order">
+<h2>Оформление заказа</h2>
+<div class="form">
+<input type="text" id="name" placeholder="Ваше имя">
+<input type="text" id="phone" placeholder="Телефон">
+<button class="btn" onclick="checkout()">Оформить заказ</button>
+</div>
+</section>
+
+<footer>
+<h2>Flo</h2>
+<p>Красота в каждом букете</p>
+</footer>
+
+</div>
+    
+<div class="cart">
+<h3>Корзина</h3>
+<ul id="cart-list"></ul>
+<p id="total">Итого: 0₽</p>
+</div>
+
+<script>
+let cart = [];
+let total = 0;
+function addToCart(name, price){
+cart.push(name);
+total += price;
+renderCart();
+}
+
+function renderCart(){
+
+const list = document.getElementById("cart-list");
+
+list.innerHTML = "";
+
+cart.forEach(item => {
+
+let li = document.createElement("li");
+li.textContent = item;
+
+list.appendChild(li);
+
+});
+
+document.getElementById("total").innerText =
+"Итого: " + total + "₽";
+
+}
+
+function checkout(){
+
+let name =
+document.getElementById("name").value;
+
+let phone =
+document.getElementById("phone").value;
+
+if(cart.length === 0){
+alert("Корзина пуста");
+return;
+}
+
+if(name === "" || phone === ""){
+alert("Введите имя и телефон");
+return;
+}
+
+alert(
+"Спасибо за заказ, " + name +
+" 🌸\n\nВаш заказ:\n" +
+cart.join(", ") +
+"\n\nСумма: " + total + "₽"
+);
+
+cart = [];
+total = 0;
+
+renderCart();
+
+document.getElementById("name").value = "";
+document.getElementById("phone").value = "";
+
+}
+
+</script>
+
+</body>
+</html>
